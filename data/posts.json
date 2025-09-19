@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Next.js 14",
+    "slug": "getting-started-nextjs-14",
+    "excerpt": "Learn how to build modern web applications with Next.js 14 and the new App Router. This comprehensive guide covers everything you need to know.",
+    "content": "Next.js 14 brings exciting new features and improvements that make building React applications even better. The App Router, which is now stable, provides a more intuitive way to structure your applications.\n\nIn this post, we'll explore the key features of Next.js 14 including:\n\n- Server Components\n- Improved routing with the App Router\n- Enhanced performance optimizations\n- Better developer experience\n\nWhether you're new to Next.js or upgrading from an older version, this guide will help you get up and running quickly.",
+    "author": "John Doe",
+    "date": "2024-01-15",
+    "tags": ["Next.js", "React", "Web Development"],
+    "readTime": "5 min read"
+  },
+  {
+    "id": 2,
+    "title": "The Power of Tailwind CSS",
+    "slug": "power-of-tailwind-css",
+    "excerpt": "Discover how Tailwind CSS can revolutionize your styling workflow and help you build beautiful, responsive designs faster than ever.",
+    "content": "Tailwind CSS has transformed the way developers approach styling. Instead of writing custom CSS, you can use utility classes to build any design directly in your markup.\n\nKey benefits of Tailwind CSS:\n\n- Rapid prototyping and development\n- Consistent design system\n- Smaller CSS bundle sizes\n- Responsive design made easy\n- Dark mode support out of the box\n\nOnce you start using Tailwind, it's hard to go back to traditional CSS approaches. The utility-first methodology encourages better design decisions and faster development cycles.",
+    "author": "Jane Smith",
+    "date": "2024-01-10",
+    "tags": ["CSS", "Tailwind", "Design", "Frontend"],
+    "readTime": "4 min read"
+  },
+  {
+    "id": 3,
+    "title": "TypeScript Best Practices for React",
+    "slug": "typescript-best-practices-react",
+    "excerpt": "Learn essential TypeScript patterns and best practices that will make your React applications more robust and maintainable.",
+    "content": "TypeScript and React make a powerful combination for building scalable applications. Here are some best practices to help you get the most out of this stack.\n\nEssential TypeScript patterns for React:\n\n- Proper component typing with interfaces\n- Generic components for reusability\n- Event handler typing\n- Props with children\n- Custom hooks with proper return types\n\nBy following these patterns, you'll catch errors early, improve code documentation, and make your codebase more maintainable for your team.",
+    "author": "Mike Johnson",
+    "date": "2024-01-05",
+    "tags": ["TypeScript", "React", "Best Practices", "Development"],
+    "readTime": "7 min read"
+  },
+  {
+    "id": 4,
+    "title": "Building Responsive Web Apps",
+    "slug": "building-responsive-web-apps",
+    "excerpt": "Master the art of creating web applications that work seamlessly across all devices with modern CSS techniques and design principles.",
+    "content": "Responsive design is no longer optional in today's multi-device world. Users expect applications to work flawlessly whether they're on a phone, tablet, or desktop.\n\nKey principles of responsive design:\n\n- Mobile-first approach\n- Flexible grid systems\n- Responsive images and media\n- Touch-friendly interfaces\n- Performance considerations\n\nWith tools like CSS Grid, Flexbox, and modern CSS features, creating responsive layouts has become more straightforward than ever. The key is to think about your users and how they'll interact with your application across different contexts.",
+    "author": "Sarah Wilson",
+    "date": "2023-12-28",
+    "tags": ["Responsive Design", "CSS", "Mobile", "UX"],
+    "readTime": "6 min read"
+  },
+  {
+    "id": 5,
+    "title": "Modern JavaScript ES2024 Features",
+    "slug": "modern-javascript-es2024-features",
+    "excerpt": "Explore the latest JavaScript features in ES2024 and how they can improve your code quality and developer productivity.",
+    "content": "JavaScript continues to evolve with new features that make the language more powerful and developer-friendly. ES2024 introduces several exciting additions to the language.\n\nNew features in ES2024:\n\n- Array grouping methods\n- Promise.withResolvers()\n- Temporal API improvements\n- New regex features\n- Enhanced error handling\n\nThese features focus on improving developer experience and making common programming tasks more straightforward. Understanding and adopting these features will help you write more modern and efficient JavaScript code.",
+    "author": "Alex Chen",
+    "date": "2023-12-20",
+    "tags": ["JavaScript", "ES2024", "Programming", "Features"],
+    "readTime": "8 min read"
+  }
+]
