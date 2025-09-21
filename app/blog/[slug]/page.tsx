@@ -6,27 +6,6 @@ type Props = {
   params: { slug: string }
 }
 
-export async function generateStaticParams() {
-  return posts.map((post) => ({
-    slug: post.slug,
-  }))
-}
-
-export async function generateMetadata({ params }: Props) {
-  const post = posts.find((post) => post.slug === params.slug)
-
-  if (!post) {
-    return {
-      title: 'Post Not Found',
-    }
-  }
-
-  return {
-    title: `${post.title} - Blog`,
-    description: post.excerpt,
-  }
-}
-
 export default function BlogPost({ params }: Props) {
   const post = posts.find((post) => post.slug === params.slug)
 
